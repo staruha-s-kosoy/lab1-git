@@ -22,6 +22,7 @@ int main() {
 	do {
 		cout << "\n=== Вариант N7: расчёты для прямоугольного треугольника ===\n";
 		cout << "1. Гипотенуза\n";
+		cout << "2. Площадь\n";
 		cout << "0. Выход\n";
 		cout << "Выберите пункт: ";
 		cin >> choice;
@@ -30,6 +31,11 @@ int main() {
 			cout << "Введите катеты a и b: ";
 			cin >> a >> b;
 			cout << "Гипотенуза = " << hypotenuse(a, b) << "\n";
+			break;
+		case 2:
+			cout << "Введите катеты a и b: ";
+			cin >> a >> b;
+			cout << "Площадь = " << rightTriangleArea(a, b) << "\n";
 			break;
 		case 0:
 			cout << "Работа завершена.\n";
