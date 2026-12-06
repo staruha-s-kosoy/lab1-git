@@ -21,21 +21,21 @@ int main() {
 	double a, b;
 	do {
 		cout << "\n=== Вариант N7: расчёты для прямоугольного треугольника ===\n";
-		cout << "1. Гипотенуза\n";
+		cout << "1. Гипотенуза (см)\n";
 		cout << "2. Площадь\n";
 		cout << "0. Выход\n";
 		cout << "Выберите пункт: ";
 		cin >> choice;
 		switch (choice) {
 		case 1:
-			cout << "Введите катеты a и b: ";
+			cout << "(1. Гипотенуза) Введите катеты a и b (см): ";
 			cin >> a >> b;
-			cout << "Гипотенуза = " << hypotenuse(a, b) << "\n";
+			cout << "Гипотенуза = " << hypotenuse(a, b) << "см\n";
 			break;
 		case 2:
-			cout << "Введите катеты a и b: ";
+			cout << "(2. Гипотенуза) Введите катеты a и b (см): ";
 			cin >> a >> b;
-			cout << "Площадь = " << rightTriangleArea(a, b) << "\n";
+			cout << "Площадь = " << rightTriangleArea(a, b) << "см^2\n";
 			break;
 		case 0:
 			cout << "Работа завершена.\n";
