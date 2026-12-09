@@ -1,19 +1,16 @@
 // Лабораторная работа № 1. Вариант 7.
 // Выполнил: Гордеев И.И., группа ПИ-63.
 #include <iostream>
+#include <cmath>
 using namespace std;
 // ===== Расчётные функции варианта =====
-// Площадь прямоугольника со сторонами a и b
-double rectangleArea(double a, double b) {
-	return a * b;
+// Гипотенуза прямоугольного треугольника со сторонами a и b
+double hypotenuse(double a, double b) {
+	return std::sqrt(a * a + b * b);
 }
-// Периметр прямоугольника со сторонами a и b
-double rectanglePerimeter(double a, double b) {
-	return 2 * (a + b);
-}
-// Диагональ прямоугольника со сторонами a и b
-double rectangleDiagonal(double a, double b) {
-	return sqrt(a * a + b * b); // не забудьте #include <cmath>
+// Площадь прямоугольного треугольника со сторонами a и b
+double rightTriangleArea(double a, double b) {
+	return a * b / 2;
 }
 // ===== Главная функция: меню =====
 int main() {
@@ -33,7 +30,7 @@ int main() {
 			cout << "Гипотенуза = " << hypotenuse(a, b) << "см\n";
 			break;
 		case 2:
-			cout << "(2. Гипотенуза) Введите катеты a и b (см): ";
+			cout << "(2. Площадь) Введите катеты a и b (см): ";
 			cin >> a >> b;
 			cout << "Площадь = " << rightTriangleArea(a, b) << "см^2\n";
 			break;
